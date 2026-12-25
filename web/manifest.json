@@ -1,0 +1,10 @@
+{
+  "name": "Fitness Tracker Pro",
+  "short_name": "Fitness Pro",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "description": "Fitness Tracker Pro mobile and web preview",
+  "orientation": "portrait-primary"
+}
